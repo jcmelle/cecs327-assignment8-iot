@@ -19,7 +19,7 @@ The server reads `public.sensor_data_virtual`. Each row has a timestamp and a JS
 Install the driver with:
 
 ```powershell
-py -m pip install psycopg2-binary
+py -m pip install -r requirements.txt
 ```
 
 ## Database configuration
